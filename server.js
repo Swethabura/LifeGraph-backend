@@ -2,6 +2,7 @@ import dotenv from "dotenv";
 import app from "./app.js";
 import connectDB from "./config/db.js";
 import { redisClient } from "./config/redis.js";
+import User from "./models/userModal.js";
 
 dotenv.config();
 
@@ -15,4 +16,5 @@ const startServer = async () => {
     })
 };
 
+console.log("User model loaded:", User.modelName)
 startServer();
